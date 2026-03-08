@@ -46,7 +46,7 @@ namespace OPP_Laborator_1
             }
         }
 
-        // ===================== READERS MENU =====================
+        //READERS MENU
         static void ReadersMenu(AppDbContext db)
         {
             while (true)
@@ -202,7 +202,7 @@ namespace OPP_Laborator_1
             }
         }
 
-        // ===================== AUTHORS MENU =====================
+        //AUTHORS MENU
         static void AuthorsMenu(AppDbContext db)
         {
             while (true)
@@ -351,7 +351,7 @@ namespace OPP_Laborator_1
             }
         }
 
-        // ===================== BOOKS MENU =====================
+        //BOOKS MENU
         static void BooksMenu(AppDbContext db)
         {
             while (true)
@@ -579,7 +579,7 @@ namespace OPP_Laborator_1
             }
         }
 
-        // ===================== REVIEWS MENU =====================
+        //REVIEWS MENU
         static void ReviewsMenu(AppDbContext db)
         {
             while (true)
@@ -753,7 +753,7 @@ namespace OPP_Laborator_1
             Console.WriteLine($"\nAverage rating: {avgRating:F1}★");
         }
 
-        // ===================== BORROWINGS MENU =====================
+        //BORROWINGS MENU
         static void BorrowingsMenu(AppDbContext db)
         {
             while (true)
@@ -974,7 +974,7 @@ namespace OPP_Laborator_1
             }
         }
 
-        // ===================== HELPER METHODS =====================
+        //HELPER METHODS
         static int ReadInt(string prompt)
         {
             while (true)
